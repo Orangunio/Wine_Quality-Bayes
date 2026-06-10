@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pattern version="1.0">
+	<variable id="fixed_acidity" position="112 176 184 224" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="volatile_acidity" position="218 92 290 140" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="citric_acid" position="425 9 497 57" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="residual_sugar" position="668 5 740 53" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="chlorides" position="1013 0 1085 48" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="free_sulfur_dioxide" position="1363 25 1435 73" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="total_sulfur_dioxide" position="1577 182 1649 230" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="density" position="1522 382 1594 430" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="pH" position="1331 461 1403 509" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="sulphates" position="897 506 969 554" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="alcohol" position="425 486 497 534" discrete="true">
+		<state id="high" />
+		<state id="low" />
+		<state id="medium" />
+	</variable>
+	<variable id="type" position="269 548 341 596" discrete="true">
+		<state id="red" />
+		<state id="white" />
+	</variable>
+	<variable id="quality_class" position="54 381 126 429" discrete="true">
+		<state id="State0" />
+		<state id="State1" />
+	</variable>
+	<directed from="volatile_acidity" to="fixed_acidity" />
+	<directed from="citric_acid" to="fixed_acidity" />
+	<directed from="residual_sugar" to="fixed_acidity" />
+	<directed from="chlorides" to="fixed_acidity" />
+	<directed from="free_sulfur_dioxide" to="fixed_acidity" />
+	<directed from="total_sulfur_dioxide" to="fixed_acidity" />
+	<directed from="density" to="fixed_acidity" />
+	<directed from="pH" to="fixed_acidity" />
+	<directed from="sulphates" to="fixed_acidity" />
+	<directed from="alcohol" to="fixed_acidity" />
+	<directed from="type" to="fixed_acidity" />
+	<directed from="quality_class" to="fixed_acidity" />
+	<directed from="citric_acid" to="volatile_acidity" />
+	<directed from="residual_sugar" to="volatile_acidity" />
+	<directed from="chlorides" to="volatile_acidity" />
+	<directed from="free_sulfur_dioxide" to="volatile_acidity" />
+	<directed from="total_sulfur_dioxide" to="volatile_acidity" />
+	<directed from="density" to="volatile_acidity" />
+	<directed from="pH" to="volatile_acidity" />
+	<directed from="sulphates" to="volatile_acidity" />
+	<directed from="alcohol" to="volatile_acidity" />
+	<directed from="type" to="volatile_acidity" />
+	<directed from="quality_class" to="volatile_acidity" />
+	<directed from="residual_sugar" to="citric_acid" />
+	<directed from="chlorides" to="citric_acid" />
+	<directed from="free_sulfur_dioxide" to="citric_acid" />
+	<directed from="total_sulfur_dioxide" to="citric_acid" />
+	<directed from="density" to="citric_acid" />
+	<directed from="pH" to="citric_acid" />
+	<directed from="sulphates" to="citric_acid" />
+	<directed from="alcohol" to="citric_acid" />
+	<directed from="type" to="citric_acid" />
+	<directed from="quality_class" to="citric_acid" />
+	<directed from="chlorides" to="residual_sugar" />
+	<directed from="free_sulfur_dioxide" to="residual_sugar" />
+	<directed from="total_sulfur_dioxide" to="residual_sugar" />
+	<directed from="density" to="residual_sugar" />
+	<directed from="pH" to="residual_sugar" />
+	<directed from="sulphates" to="residual_sugar" />
+	<directed from="alcohol" to="residual_sugar" />
+	<directed from="type" to="residual_sugar" />
+	<directed from="quality_class" to="residual_sugar" />
+	<directed from="free_sulfur_dioxide" to="chlorides" />
+	<directed from="total_sulfur_dioxide" to="chlorides" />
+	<directed from="density" to="chlorides" />
+	<directed from="pH" to="chlorides" />
+	<directed from="sulphates" to="chlorides" />
+	<directed from="alcohol" to="chlorides" />
+	<directed from="type" to="chlorides" />
+	<directed from="quality_class" to="chlorides" />
+	<directed from="free_sulfur_dioxide" to="total_sulfur_dioxide" />
+	<directed from="free_sulfur_dioxide" to="density" />
+	<directed from="free_sulfur_dioxide" to="alcohol" />
+	<directed from="free_sulfur_dioxide" to="quality_class" />
+	<directed from="density" to="total_sulfur_dioxide" />
+	<directed from="pH" to="total_sulfur_dioxide" />
+	<directed from="sulphates" to="total_sulfur_dioxide" />
+	<directed from="alcohol" to="total_sulfur_dioxide" />
+	<directed from="type" to="total_sulfur_dioxide" />
+	<directed from="quality_class" to="total_sulfur_dioxide" />
+	<directed from="pH" to="density" />
+	<directed from="sulphates" to="density" />
+	<directed from="alcohol" to="density" />
+	<directed from="type" to="density" />
+	<directed from="quality_class" to="density" />
+	<directed from="sulphates" to="pH" />
+	<directed from="pH" to="alcohol" />
+	<directed from="type" to="pH" />
+	<directed from="sulphates" to="alcohol" />
+	<directed from="type" to="sulphates" />
+	<directed from="sulphates" to="quality_class" />
+	<directed from="quality_class" to="alcohol" />
+</pattern>

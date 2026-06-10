@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This network was created in GeNIe Academic, which can be used for academic teaching and research purposes only -->
+<smile version="1.0" id="wine_discretized" numsamples="10000" discsamples="10000">
+	<nodes>
+		<cpt id="quality_class">
+			<state id="State0" />
+			<state id="State1" />
+			<probabilities>0.3669385870401724 0.6330614129598277</probabilities>
+		</cpt>
+		<cpt id="fixed_acidity">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.3678691275167785 0.3104026845637584 0.3217281879194631 0.2815463165572575 0.3770970094821298 0.3413566739606127</probabilities>
+		</cpt>
+		<cpt id="volatile_acidity">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.450503355704698 0.2231543624161074 0.3263422818791946 0.262338925358619 0.4330172623389253 0.3046438123024556</probabilities>
+		</cpt>
+		<cpt id="citric_acid">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.3183724832214765 0.450503355704698 0.2311241610738255 0.3070751276440554 0.2907853148553367 0.4021395575006078</probabilities>
+		</cpt>
+		<cpt id="residual_sugar">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.3603187919463087 0.3615771812080537 0.2781040268456376 0.3170435205446147 0.350109409190372 0.3328470702650134</probabilities>
+		</cpt>
+		<cpt id="chlorides">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.4400167785234899 0.1996644295302013 0.3603187919463087 0.2686603452467785 0.424750790177486 0.3065888645757355</probabilities>
+		</cpt>
+		<cpt id="free_sulfur_dioxide">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.3166946308724832 0.4165268456375839 0.2667785234899329 0.3398978847556528 0.3007537077558959 0.3593484074884513</probabilities>
+		</cpt>
+		<cpt id="total_sulfur_dioxide">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.3917785234899329 0.3494127516778524 0.2588087248322148 0.2951616824702164 0.3287138341842937 0.3761244833454899</probabilities>
+		</cpt>
+		<cpt id="density">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.4567953020134228 0.1799496644295302 0.363255033557047 0.2611232676878191 0.4352054461463652 0.3036712861658157</probabilities>
+		</cpt>
+		<cpt id="pH">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.3036912751677852 0.348993288590604 0.3473154362416107 0.3347921225382932 0.3313882810600535 0.3338195964016533</probabilities>
+		</cpt>
+		<cpt id="sulphates">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.2923657718120805 0.3498322147651007 0.3578020134228188 0.3559445660102115 0.3695599319231704 0.274495502066618</probabilities>
+		</cpt>
+		<cpt id="alcohol">
+			<state id="high" />
+			<state id="low" />
+			<state id="medium" />
+			<parents>quality_class</parents>
+			<probabilities>0.100251677852349 0.5499161073825504 0.3498322147651007 0.4206175540967663 0.2227084852905422 0.3566739606126915</probabilities>
+		</cpt>
+		<cpt id="type">
+			<state id="red" />
+			<state id="white" />
+			<parents>quality_class</parents>
+			<probabilities>0.3120805369127517 0.6879194630872483 0.2078774617067834 0.7921225382932167</probabilities>
+		</cpt>
+	</nodes>
+	<extensions>
+		<genie version="1.0" app="GeNIe 5.0.6522.0 ACADEMIC" name="wine_discretized">
+			<node id="fixed_acidity">
+				<name>fixed_acidity</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>334 118 406 166</position>
+			</node>
+			<node id="volatile_acidity">
+				<name>volatile_acidity</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>312 171 384 219</position>
+			</node>
+			<node id="citric_acid">
+				<name>citric_acid</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>253 211 325 259</position>
+			</node>
+			<node id="residual_sugar">
+				<name>residual_sugar</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>172 226 244 274</position>
+			</node>
+			<node id="chlorides">
+				<name>chlorides</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>92 211 164 259</position>
+			</node>
+			<node id="free_sulfur_dioxide">
+				<name>free_sulfur_dioxide</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>32 172 104 220</position>
+			</node>
+			<node id="total_sulfur_dioxide">
+				<name>total_sulfur_dioxide</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>10 118 82 166</position>
+			</node>
+			<node id="density">
+				<name>density</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>32 65 104 113</position>
+			</node>
+			<node id="pH">
+				<name>pH</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>91 25 163 73</position>
+			</node>
+			<node id="sulphates">
+				<name>sulphates</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>172 10 244 58</position>
+			</node>
+			<node id="alcohol">
+				<name>alcohol</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>252 25 324 73</position>
+			</node>
+			<node id="type">
+				<name>type</name>
+				<interior color="e5f6f7" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>312 64 384 112</position>
+			</node>
+			<node id="quality_class">
+				<name>quality_class</name>
+				<interior color="ffff80" />
+				<outline color="000080" />
+				<font color="000000" name="Arial" size="8" />
+				<position>172 118 244 166</position>
+			</node>
+			<textbox>
+				<caption>Input file: wine_discretized\nData rows: 6497\nElapsed time: 0.015s\n\nLearning algorithm: Naive Bayes\nAlgorithm options:\nClass variable: quality_class\n\nEM Log Likelihood: -84851.1</caption>
+				<font color="000000" name="Arial" size="8" />
+				<position>10 294 165 420</position>
+			</textbox>
+		</genie>
+	</extensions>
+</smile>
